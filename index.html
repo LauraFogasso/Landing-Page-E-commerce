@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<title>Veste Art | Moda Unisex</title>
+
+</head>
+
+<body>
+
+<header>
+<div class="container nav">
+
+<div class="logo">Veste Art</div>
+
+<div class="menu">
+<a href="#vitrine">Coleção</a>
+<a href="#produtos">Produtos</a>
+<a href="#beneficios">Benefícios</a>
+</div>
+
+</div>
+</header>
+
+<section class="hero">
+
+<div class="container">
+
+<h1>Moda que Expressa Sua Arte</h1>
+
+<p>
+Roupas unisex modernas para quem vive com estilo.
+</p>
+
+<a href="#produtos" class="btn">Ver Produtos</a>
+
+<a href="https://wa.me/5511999999999" class="btn">
+Comprar no WhatsApp
+</a>
+
+</div>
+
+</section>
+
+<section id="vitrine" class="vitrine">
+
+<div class="container">
+
+<h2>Coleção em Destaque</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="look1.jpg">
+<div class="card-info">
+Minimal Fashion
+</div>
+</div>
+
+<div class="card">
+<img src="look2.jpg">
+<div class="card-info">
+Moletom Estiloso
+</div>
+</div>
+
+<div class="card">
+<img src="look3.jpg">
+<div class="card-info">
+Casual Premium
+</div>
+</div>
+
+<div class="card">
+<img src="look4.jpg">
+<div class="card-info">
+Urban Style
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="produtos" class="carousel">
+
+<div class="container">
+
+<h2>Produtos Populares</h2>
+
+<div class="carousel-track" id="carousel">
+
+<div class="product">
+<img src="popular 1.jpg">
+<h3>Cropped Verão</h3>
+<div class="price">R$80</div>
+<a href="#" class="btn">Comprar</a>
+</div>
+
+<div class="product">
+<img src="popular 2.jpg">
+<h3>Calça Pantalona</h3>
+<div class="price">R$150</div>
+<a href="#" class="btn">Comprar</a>
+</div>
+
+<div class="product">
+<img src="popular 3.jpg">
+<h3>Calça Casual</h3>
+<div class="price">R$170</div>
+<a href="#" class="btn">Comprar</a>
+</div>
+
+<div class="product">
+<img src="popular 4.jpg">
+<h3>Streetwear</h3>
+<div class="price">R$90</div>
+<a href="#" class="btn">Comprar</a>
+</div>
+
+<div class="product">
+<img src="popular 5.jpg">
+<h3>Church Style</h3>
+<div class="price">R$220</div>
+<a href="#" class="btn">Comprar</a>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="beneficios" class="benefits">
+
+<div class="container">
+
+<h2>Por que escolher a Veste Art?</h2>
+
+<div class="benefit-grid">
+
+<div>🚚 Envio para todo Brasil</div>
+<div>💳 Parcelamento facilitado</div>
+<div>🔄 Troca garantida</div>
+<div>🔥 Moda unisex moderna</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<img src="logo1.png" width="100">
+
+<p><strong>Veste Art</strong></p>
+
+
+<p>© Cotia-SP, 2026 - Laura • Leonardo • Manuella • Vitor • Matehus • Mayume • Kamilly • Lais • Lucas</p>
+
+
+</footer>
+
+<a href="https://wa.me/5511999999999" class="whatsapp">
+💬
+</a>
+
+<script>
+
+/* CARROSSEL AUTOMÁTICO */
+
+const carousel = document.getElementById('carousel')
+
+let scrollAmount = 0
+
+function autoScroll(){
+
+scrollAmount += 270
+
+if(scrollAmount >= carousel.scrollWidth){
+scrollAmount = 0
+}
+
+carousel.scrollTo({
+left:scrollAmount,
+behavior:"smooth"
+})
+
+}
+
+setInterval(autoScroll,3000)
+
+</script>
+
+</body>
+</html>
